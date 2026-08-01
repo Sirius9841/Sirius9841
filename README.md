@@ -29,4 +29,4 @@ I am developing my skills in Python automation, applied machine learning, softwa
 
 ## Contact
 
-- Email: [m.sigtermans98@gmail.com](mailto:m.sigtermans44@gmail.com)
+- Email: [m.sigtermans44@gmail.com](mailto:m.sigtermans44@gmail.com)
